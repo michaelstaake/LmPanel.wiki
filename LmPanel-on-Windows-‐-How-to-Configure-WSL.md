@@ -65,10 +65,6 @@ sudo systemctl enable --now docker
 
 ## NVIDIA
 
-if you are using AMD or Intel GPUs, you can skip this section.
-
-### NVIDIA Container Toolkit
-
 ```bash
 # Add NVIDIA Container Toolkit repository
 curl -fsSL https://nvidia.github.io/libnvidia-container/gpgkey | sudo gpg --dearmor -o /usr/share/keyrings/nvidia-container-toolkit-keyring.gpg
@@ -93,6 +89,19 @@ sudo systemctl restart docker
 sudo apt install -y libnvidia-gl-595-server libvulkan1
 ```
 
-# 5. Continue to LmPanel Installation
+## AMD/Intel Arc
 
-At this point, you should be ready to download and install LmPanel. Please refer to the appropriate documentation for that.
+```bash
+# Update repositories and install the Mesa Vulkan drivers + utilities
+sudo apt update
+sudo apt install -y mesa-vulkan-drivers vulkan-tools
+
+# Ensure your user account can access the GPU rendering nodes
+sudo usermod -aG video,render $USER
+newgrp render
+```
+
+# 5. Run LmPanel
+
+At this point, your system should be ready to run LmPanel. Refer to the "Quick Start" section of the LmPanel README for how to proceed.
+
