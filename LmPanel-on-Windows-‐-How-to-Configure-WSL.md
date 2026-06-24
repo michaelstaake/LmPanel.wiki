@@ -93,6 +93,6 @@ sudo systemctl restart docker
 sudo apt install -y libnvidia-gl-595-server libvulkan1
 ```
 
-#5. Continue to LmPanel Installation
+# 5. Continue to LmPanel Installation
 
 At this point, you should be ready to download and install LmPanel. Please refer to the appropriate documentation for that.
