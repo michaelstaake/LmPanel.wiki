@@ -21,7 +21,7 @@ wsl --set-default Ubuntu-26.04
 
 ```
 
-# 2. Enter your Ubuntu environment
+Enter your Ubuntu environment
 
 ```powershell
 
@@ -30,7 +30,7 @@ wsl -d Ubuntu-26.04
 
 ```
 
-# 3. Install Docker
+# 2. Install Docker
 
 ```bash
 # Install prerequisites
@@ -61,7 +61,7 @@ sudo systemctl enable --now docker
 
 ```
 
-# 4. GPU-Specific Tasks
+# 3. GPU-Specific Tasks
 
 ## NVIDIA
 
@@ -101,7 +101,7 @@ sudo usermod -aG video,render $USER
 newgrp render
 ```
 
-# 5. Run LmPanel
+# 4. Run LmPanel
 
 At this point, your system should be ready to run LmPanel. Refer to the "Quick Start" section of the LmPanel README for how to proceed.
 
